@@ -1,0 +1,7 @@
+72322a848ab928aa5c89f0cb78209805
+::res://::1776097133
+default_env.tres::Environment::127009211851457::1776096844::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::4589939230603620370::1776096856::1776097136::1::::<><><>0<>0<>8af90ed03a4e27e1177a5df74690ed93<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+main.tscn::PackedScene::3144605::1776096870::0::1::::<><><>0<>0<><>::res://player.tscn
+player.gd::GDScript::8639414600946983811::1776096998::0::1::::<>CharacterBody3D<><>0<>0<><>::
+player.tscn::PackedScene::-1::1776096920::0::1::::<><><>0<>0<><>::res://player.gd

@@ -1,0 +1,10 @@
+[gd_resource type="Environment" format=3 uid="uid://cdefaultev"]
+
+[resource]
+background_mode = 1
+background_color = Color(0.156863, 0.172549, 0.215686, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.4, 0.4, 0.4, 1)
+ambient_light_energy = 0.5
+glow_enabled = true
+glow_intensity = 0.05
